@@ -2,7 +2,7 @@
 [[Home]]
 
 # Background & Terminology
-[[Background & Terminology]]
+[[Background and Terminology]]
 
 # Getting Started
 [[Device Configuration]]
