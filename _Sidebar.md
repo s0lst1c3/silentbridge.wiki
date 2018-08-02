@@ -1,11 +1,10 @@
 # Overview
-[[Quick start]]
+[[Overview & Features]]
 
-[[Browser benefits]]
+[[Additional Features]]
 
-[[Features]]
-
-[[Examples]]
+# Background & Terminology
+[[Background & Terminology]]
 
 # Test design
 [[Interfaces]]
