@@ -11,7 +11,7 @@ Next run the quick-setup file as shown below to complete the silentbridge setup 
 
 ### Adding Callhome Capabilities
 
-Next, you'll need to configure your deice to allow remote access through your side channel interface. Once again, there are many ways of doing this. Perhaps the simplest and most reliable way of achieving this is to use a reverse SSH tunnel to an SSH redirector, as shown in the following diagram.
+Next, you'll need to configure your device to allow remote access through your side channel interface. Once again, there are many ways of doing this. Perhaps the simplest and most reliable way of achieving this is to use a reverse SSH tunnel to an SSH redirector, as shown in the following diagram.
 
 LATERDIAGRAM HERE
 
