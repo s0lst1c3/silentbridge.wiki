@@ -5,7 +5,7 @@
 [[Background and Terminology]]
 
 # Getting Started
-[[Device Configuration]]
+[[Hardware Setup]]
 
 [[Software Setup]]
 
