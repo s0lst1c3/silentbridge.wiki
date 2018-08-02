@@ -26,3 +26,5 @@ Once you've read through the links above to understand how the system works, you
 
 
 ### Arduino Stuff
+
+If you plan on making use of Device Configuration B (see: LATERSECTION), then you'll need to flash your a
