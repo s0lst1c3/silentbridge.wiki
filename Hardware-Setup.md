@@ -2,7 +2,7 @@
 
 Blah blah blah LATERfillthisin
 
-### Option 1 - Basic Configuration
+### Device Configuration A - Basic Configuration
 *Effective against: 802.x-2004, 802.1x-2001*
 
 Silentbridge is a tool for bypassing wired port security. As such, it is meant to be run on a dedicated, purpose-built, leave-behind device that can be run continuously without being shut down. We recommend using an small microcomputer such as an Intel NUC. 
@@ -26,7 +26,7 @@ Your device should implement the configuration shown in the diagram below (altho
 
 ![Basic Configuration](https://github.com/s0lst1c3/readme-images/raw/master/basic-configuration-2.png)
 
-### Option 2 - Advanced Configuration With Mechanical Bypass
+### Device Configuration B - Advanced Configuration With Mechanical Bypass
 *Effective against: 802.1x-2010, 802.x-2004, 802.1x-2001*
 
 Our second configuration builds off of Option 1, keeping all of the key design elements of the first device while adding two physical A/B Ethernet splitters that can be used to bypass the device entirely. When the splitters are in position A, they connect directly to each another using an ethernet patch cable. This causes the device acts as an ethernet extender, bypassing the network interfaces of the rogue device entirely.
