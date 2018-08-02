@@ -1,7 +1,5 @@
 # Overview
-[[Overview & Features]]
-
-[[Additional Features]]
+[[Home]]
 
 # Background & Terminology
 [[Background & Terminology]]
