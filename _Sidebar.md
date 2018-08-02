@@ -6,14 +6,10 @@
 # Background & Terminology
 [[Background & Terminology]]
 
-# Test design
-[[Interfaces]]
+# Getting Started
+[[Device Configuration]]
 
-[[XML specification]]
-
-[[Test_create tool]]
-
-[[Pooling tests]]
+[[Software Setup]]
 
 # Running a test
 [[Local test]]
