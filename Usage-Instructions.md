@@ -63,7 +63,7 @@ Then, use tcpdump to passively sniff the following data points:
 - subnet netmask
 - gateway IP
 
-Then, use the --rogue-gateway command to perform the rogue gateway attack. 
+Then, use the --rogue-gateway command to perform the rogue gateway attack:
 
 ./silentbridge --rogue-gateway --upstream eno1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --switch-mac 00:42:5a:87:57:85 --netmask 255.255.255.0 --gw-ip 192.168.1.1 
 
@@ -82,6 +82,8 @@ Next, use tcpdump to sniff traffic on the interfaces connected to the device's p
 - switch MAC address
 - subnet netmask
 - gateway IP
+
+Then, use the --rogue-gateway command to perform the rogue gateway attack:
 
 `./silentbridge --rogue-gateway --upstream eno1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --switch-mac 00:42:5a:87:57:85 --netmask 255.255.255.0 --gw-ip 192.168.1.1 --use-splitters`
 
@@ -121,7 +123,24 @@ Then, use the --bait-n-switch command to perform the Bait n Switch attack:
 
 `./silentbridge --bait-n-switch --upstream eno1 --gw-ip 192.168.1.1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --netmask 255.255.255.0 --client-ip 192.168.1.93 --wired-conf wired.conf `
 
-You'll need to use the --wired-conf flag to provide silentbridge with a valid wpa_supplicant configuration file containing your stolen EAP credentials for the Bait n Switch to work. Example wpa_supplicant configuration files have been provided in the 'saple-wpa-supplicant-configs' directory of the project repo.
+You'll need to use the --wired-conf flag to provide silentbridge with a valid wpa_supplicant configuration file containing your stolen EAP credentials for the Bait n Switch to work. Example wpa_supplicant configuration files have been provided in the 'sample-wpa-supplicant-configs' directory of the project repo.
 
+### Bait n Switch - Device Configuration B
 
+Begin by using the --splitterctl command to make sure that both splitters are in the "bypass" position:
+
+`./silentbridge --splitterctl --upstream-splitter bypass --phy-splitter bypass`
+
+Next, use tcpdump to sniff traffic on the interfaces connected to the device's passive tap. Gather the following data points:
+
+- supplicant MAC address
+- supplicant IP address
+- subnet netmask
+- gateway IP
+
+Then, use the --bait-n-switch command to perform the Bait n Switch attack: 
+
+`./silentbridge --bait-n-switch --upstream eno1 --gw-ip 192.168.1.1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --netmask 255.255.255.0 --client-ip 192.168.1.93 --wired-conf wired.conf ` --use-splitters
+
+You'll need to use the --wired-conf flag to provide silentbridge with a valid wpa_supplicant configuration file containing your stolen EAP credentials for the Bait n Switch to work. Example wpa_supplicant configuration files have been provided in the 'sample-wpa-supplicant-configs' directory of the project repo.
 
