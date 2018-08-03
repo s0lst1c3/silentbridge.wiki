@@ -14,8 +14,8 @@ Silentbridge is a tool for bypassing wired port security. As such, it is meant t
 
 There are many ways to configure a leave-behind device, but for Silentbridge to run correctly your implementation must have the following features:
 
-- a reliable side channel interface such as an LTE modem (see: LATERRELEVENTSECTION)
-- the ability to call home to a C2 server (see: LATERRELEVENTSECTION)
+- a reliable side channel interface such as an LTE modem 
+- the ability to call home to a C2 server (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Software-Setup))
 
 We document each of these features in the sections that follow. 
 
@@ -25,7 +25,7 @@ Additionally, the the leave-behind device must equipped with the following netwo
 - **upstream** — the interface that Is used to connect the device with the authenticator
 - **sidechannel** — The sidechannel interface is used to establish the egress channel described in SECTION.
 
-If you want to use Silentbridge to bypass 802.1x-2010 (or simply want to make your device extra stealthy) you'll need to equip your device with mechanical Ethernet splitters as described in LATERRELEEVENTSECTION. If you choose to go this route, we also recommend adding a passive Ethernet tap to your device as described in LATERSECTION.
+If you want to use Silentbridge to bypass 802.1x-2010 (or simply want to make your device extra stealthy) you'll need to equip your device with mechanical Ethernet splitters as described in [Hardware Setup](https://github.com/s0lst1c3/silentbridge/wiki/Hardware-Setup).
 
 Your device should implement the configuration shown in the diagram below (although don't worry about the transparent bridge, since this gets implemented in software by silentbridge).
 
