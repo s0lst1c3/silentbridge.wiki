@@ -1,9 +1,11 @@
 ## Initial Setup - Device
 
-There are two ways to configure a device to use silent
+There are two ways to configure a device to use silentbridge:
+
+- Device Configuration A - Basic Configuration
+- Device Configuration B - Advanced Configuration With Mechanical Bypass and Passive Ethernet Tap
 
 If you want to get up and running quickly and just plan on attacking 802.1x-2004 (which is what you'll see in most pentesting scenarios), go with Device Configuration A. However, if you need to bypass 802.1x-2010 or simply want a stealthier and more versatile silentbridge implementation, go with Device Configuration B. Note that you will need to be comfortable getting your hands dirty with electrics assembly and wiring in order to use Device Configuration B.
-
 
 ### Device Configuration A - Basic Configuration
 *Effective against: 802.x-2004, 802.1x-2001*
@@ -73,14 +75,4 @@ Our recommendation is to establish a side channel using a USB LTE modem, as it s
 
  - [https://trick77.com/setting-up-huawei-e3276-150-4g-lte-usb-modem-ubuntu-server-desktop/](https://trick77.com/setting-up-huawei-e3276-150-4g-lte-usb-modem-ubuntu-server-desktop/)
 
-Make sure that when you configure your device to use the side channel to acquire an Internet connection on boot. 
-
-### Placing the Device
-
-Before placing the device, ensure that you have properly setup the device following the instructions in DEVICE SETUP and ESTABLISHING_EGRESS_CHANNEL.
-
-The device should be placed directly between the authenticator and the supplicant, as shown in the diagram below:
-
-IMAGE HERE
-
-The interface that is connected to the authenticator becomes the upstream interface. The interface that is connected to the supplicant becomes the PHY interface.
+Make sure that you configure your device to acquire an Internet connection on boot using the side channel.
