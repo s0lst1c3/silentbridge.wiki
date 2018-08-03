@@ -11,15 +11,5 @@
 
 [[Software Setup]]
 
-# Running a test
-[[Local test]]
-
-[[Remote test]]
-
-[[Sample rate]]
-
-# Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
+# Usage Instructions
+[[ Usage Instructions ]]
