@@ -10,6 +10,7 @@ Begin connecting your rogue device between the supplicant and authenticator as d
 Then, connect to your device using your side channel (see: LATERSECTION).
 
 If you are using the LATERLINKTODevice Configuration BSECTION, make sure both splitters are in the "connect" position by running the --splitterctl command:
+
 _skip this if you are not using Device Configuration B_
 
 `./silentbridge --splitterctl --upstream-splitter connect --phy-splitter connect`
@@ -32,6 +33,7 @@ First, use tcpdump to gather the following data points:
 - MAC address of switch
 
 Then, use the --add-interaction flag to add network interaction to your bridge:
+
 _replace the interface names, IPs, and MAC addresses below with the data gathered using tcpdump_
 
 `./silentbridge --add-interaction --gw-mac d0:17:c2:3f:af:e0 --client-ip 192.168.1.81 --upstream eno1 --client-mac 38:60:32:d0:ef:0b --phy eno2 --switch-mac 00:42:5a:87:09:85 --sidechannel eno3`
