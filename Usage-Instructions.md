@@ -41,6 +41,8 @@ _replace the interface names, IPs, and MAC addresses below with the data gathere
 
 Congrats - you can now interact with anything on the network except the supplicant.
 
+## Rogue Gateway Attack
+_Effective against: 802.1x-2004, 802.1x-2001_
 
 
 
