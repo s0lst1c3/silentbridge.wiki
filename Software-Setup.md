@@ -25,7 +25,7 @@ Once you've read through the links above to understand how the system works, you
 - [https://github.com/s0lst1c3/txlab-ssh-callhome-scripts](https://github.com/s0lst1c3/txlab-ssh-callhome-scripts)
 
 
-### Arduino Stuff
+### Arduino Setup
 
 If you plan on making use of Device Configuration B (see: LATERSECTION), then you'll need to install some additional software to control the Arduino device over a USB serial connection. Additionally, you'll need to flash your Arduino with Nanpy.
 
