@@ -27,4 +27,12 @@ Once you've read through the links above to understand how the system works, you
 
 ### Arduino Stuff
 
-If you plan on making use of Device Configuration B (see: LATERSECTION), then you'll need to flash your a
+If you plan on making use of Device Configuration B (see: LATERSECTION), then you'll need to install some additional software to control the Arduino device over a USB serial connection. Additionally, you'll need to flash your Arduino with Nanpy.
+
+Instructions for setting up your Arduino device can be found here (assumes Geekduino as specified in LATERPARTSLIST):
+
+- [http://learn.robotgeek.com/robotgeek-101-1/228-geekduino-getting-started-guide-2.html](http://learn.robotgeek.com/robotgeek-101-1/228-geekduino-getting-started-guide-2.html)
+
+Instructions for flashing your Arduino device with Nanpy can be found here:
+
+- [https://nanpy.github.io/](https://nanpy.github.io/](https://nanpy.github.io/](https://nanpy.github.io/)
