@@ -12,14 +12,14 @@ The Bait n Switch attack uses the following steps give you access to the network
 
 In essence, the Bait n Switch attack silently swaps the authorized device with the attacker's rogue device. Since this attack will cause a temporary denial of service for the authorized device, it is best to perform it during off hours during which the authorized device is not likely to be in use.
 
-Begin connecting your rogue device between the supplicant and authenticator as described in LATERSECTION.
+Begin connecting your rogue device between the supplicant and authenticator as described in [Device Placement](https://github.com/s0lst1c3/silentbridge/wiki/Device-Placement).
 
-Next, connect to your device using your side channel (see: LATERSECTION).
+Next, connect to your device using your side channel (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Software-Setup)).
 
 Then, follow the instruction set below that is relevant to your device's configuration:
 
 ### Bait n Switch - Device Configuration A
-Begin by performing a classic 802.1x bypass as described in LATERSECTION.
+Begin by performing a classic 802.1x bypass as described in [Classic 802.1x Bypass](https://github.com/s0lst1c3/silentbridge/wiki/Classic-802.1x-Bypass).
 
 Then, use tcpdump to passively sniff the following data points:
 
