@@ -31,7 +31,6 @@ Your device should implement the configuration shown in the diagram below (altho
 
 Our second configuration builds off of Option 1, keeping all of the key design elements of the first device while adding two physical A/B Ethernet splitters that can be used to bypass the device entirely. When the splitters are in position A, they connect directly to each another using an ethernet patch cable. This causes the device acts as an ethernet extender, bypassing the network interfaces of the rogue device entirely.
 
-
 ![Splitters in Mode A ](https://github.com/s0lst1c3/readme-images/raw/master/splitters-a.png)
 
 When the splitters are in position B, ethernet traffic passes directly to the upstream and PHY interfaces of the rogue device. Specifically, placing both splitters in position B connects the upstream interface to the authenticator, and connects the PHY interface to the supplicant.
@@ -43,6 +42,8 @@ Both A/B splitters can be operated independently of one another.
 #### Implementation
 
 *Disclaimer - This configuration uses enough electrical power to seriously hurt you. We do not recommend messing with this if you feel that it is beyond your skill level, nor do we take any responsibility if you suffer from an electrical shock or manage to injure yourself in any other way. Additionallly, we do not take responsibility to any physical harm you manage to inflict on others as a result of this project.*
+
+This project is vendor agnostic. With that said, it's always nice to have a list of parts that you know will work, so we've provided one. Feel free to use different manufacturers / models, although we give no guarantees that your device will function.
 
 ##### Parts List
 
@@ -58,11 +59,11 @@ Both A/B splitters can be operated independently of one another.
 
 ##### Wiring
 
-Remove the outer casing from the mechanical A/B splitters, then build the device using the following wiring diagram.
+Remove the outer casing from the mechanical A/B splitters, then build the device using the following wiring diagram. 
 
 ![Wiring Diagram](https://github.com/s0lst1c3/readme-images/raw/master/Untitled%20Diagram.png)
 
-### Establishing an Side Channel
+### Establishing a Side Channel
 Establishing a reliable side channel is absolutely vital for maintaining control of your leave-behind device, since silentbridge is designed to be deployed in hostile network environments where the ability to bypass egress filtering is not a guarantee. Previous tools for bypassing wired port security have relied on DNATing and hidden services to provide the attacker with connectivity to the leave-behind device. While this approach may have made sense at the time, the many drawbacks to this approach no longer make sense in an era in which reliable cellular modems are readily available on the commodity market.
 
 Our recommendation is to establish a side channel using a USB LTE modem, as it should be sufficient in most cases. There are many Linux compatible modems out there, so just pick one that works for your choice of hardware platform. One example for setting up the LTE modem can be found here:
