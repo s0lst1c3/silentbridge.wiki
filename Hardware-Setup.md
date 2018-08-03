@@ -1,6 +1,9 @@
 ## Initial Setup - Device
 
-Blah blah blah LATERfillthisin
+There are two ways to configure a device to use silent
+
+If you want to get up and running quickly and just plan on attacking 802.1x-2004 (which is what you'll see in most pentesting scenarios), go with Device Configuration A. However, if you need to bypass 802.1x-2010 or simply want a stealthier and more versatile silentbridge implementation, go with Device Configuration B. Note that you will need to be comfortable getting your hands dirty with electrics assembly and wiring in order to use Device Configuration B.
+
 
 ### Device Configuration A - Basic Configuration
 *Effective against: 802.x-2004, 802.1x-2001*
