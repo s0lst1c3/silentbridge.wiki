@@ -9,6 +9,10 @@ Begin connecting your rogue device between the supplicant and authenticator as d
 
 Next, connect to your device using your side channel (see: LATERSECTION).
 
+Next, use the --cert-wizard flag to generate a self-signed certificate:
+
+`./silentbridge --cert-wizard`
+
 Then, follow the instruction set below that is relevant to your device's configuration:
 
 ### Rogue Gateway - Device Configuration A
