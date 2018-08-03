@@ -12,7 +12,6 @@
 [[Software Setup]]
 
 # Usage Instructions
-[[ Usage Instructions ]]
 
 [[ Classic 802.1x Bypass ]]
 
