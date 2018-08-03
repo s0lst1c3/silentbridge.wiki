@@ -16,6 +16,7 @@ _skip this if you are not using Device Configuration B_
 `./silentbridge --splitterctl --upstream-splitter connect --phy-splitter connect`
 
 Next, use the --create-bridge command to create a simple transparent bridge:
+
 _substitute eno1, eno2, and eno3 for the names of your upstream, PHY, and sidechannel interfaces_
 
 `./silentbridge --create-bridge  --upstream eno1 --phy eno2--sidechannel eno3`
