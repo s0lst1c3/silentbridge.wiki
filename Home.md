@@ -1,13 +1,13 @@
 ![](https://raw.githubusercontent.com/s0lst1c3/readme-images/master/silent-bridge-logo.png)
 
 # silentbridge
-by Gabriel Ryan ([@s0lst1c3](https://twitter.com/s0lst1c3)) @ Digital Silence (info@digitalsilence.com)
+by Gabriel Ryan ([@s0lst1c3](https://twitter.com/s0lst1c3)) @ SpecterOps (gryan@specterops.io)
 
 ## Overview
 
 Silentbridge is a toolkit for quickly bypassing 802.1x port security first presented at DEF CON 26. It improves upon existing techniques for bypassing 802.1x-2004, and some new techniques for attacking both 802.1x-2004 and 802.1x-2010 via their authentication process.
 
-You can check out the accompanying PowerPoint slides, blog, and whitepaper at [https://digitalsilence.com/blog](https://digitalsilence.com/blog). A link to the recorded talk will be added to the blog post when made available by DEF CON.
+You can check out the accompanying whitepaper at [https://www.researchgate.net/publication/327402715_Bypassing_Port_Security_In_2018_-_Defeating_MACsec_and_8021x-2010](https://www.researchgate.net/publication/327402715_Bypassing_Port_Security_In_2018_-_Defeating_MACsec_and_8021x-2010).
 
 
 | Technique | Description| Defeats 802.1x-2004 | Defeats 802.x-2010  / MACSEC|
